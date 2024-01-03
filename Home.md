@@ -7,3 +7,4 @@
 
 ## Общие модули
 * [State](State-Shared)
+* [SyncManager](SyncManager-Shared)
