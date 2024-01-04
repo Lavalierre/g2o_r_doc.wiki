@@ -7,4 +7,3 @@
 
 ## Общие модули
 * [State](State-Shared)
-* [Sync](Sync-Shared)
